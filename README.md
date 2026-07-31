@@ -1,42 +1,21 @@
-# Mobile Project 1
+# Project Presentation
 
-## Student
-Hossein Khaleghi
+Hello.
 
-## About Project
+My project is a simple mobile application for Mobile Programming 1 course.
 
-This is a simple mobile application created for the Mobile Programming 1 course.
+This application has two screens.
 
-The application has two screens.
+The first screen is the login page.
+The user enters a username and password.
+After checking the information, if the login is successful, the user enters the second screen.
 
-### Screen 1
-- Login Page
-- Username
-- Password
-- Login Button
+The second screen shows a welcome message and displays a custom list.
 
-If the username and password are correct, the user enters the second screen.
+Each item of the list contains an image, a title and a description.
 
-### Screen 2
-- Welcome message
-- Custom List
-- Image
-- Title
-- Description
+I used MIT App Inventor to create this project and used local storage for saving information.
 
-## Features
+The purpose of this project was to learn mobile application design, user login, screen navigation and displaying information.
 
-- Login
-- Two Screens
-- Welcome Message
-- Custom List
-- Simple Local Storage
-
-## Tools
-
-- MIT App Inventor
-- TinyDB
-
-## Project Goal
-
-Learning the basics of mobile application development.
+Thank you.
