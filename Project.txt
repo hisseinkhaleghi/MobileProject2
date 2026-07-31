@@ -1,0 +1,14 @@
+Project Name:
+Mobile Project 1
+
+Course:
+Mobile Programming 1
+
+Description:
+Simple Login Application
+
+Components:
+- Login Screen
+- Home Screen
+- TinyDB
+- Custom List
