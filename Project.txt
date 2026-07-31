@@ -1,14 +1,39 @@
-Project Name:
-Mobile Project 1
+# Mobile Project 1
 
-Course:
-Mobile Programming 1
+## Introduction
 
-Description:
-Simple Login Application
+This project is a simple mobile application created for Mobile Programming 1 course.
 
-Components:
+The application is designed with two screens:
 - Login Screen
 - Home Screen
+
+## Project Description
+
+In the first screen, the user enters username and password.
+
+The application checks the entered information and if the login is successful, the user moves to the second screen.
+
+In the second screen, the application shows a welcome message with the user's name.
+
+Also, a custom list is displayed. Each item in the list contains:
+- Image
+- Title
+- Description
+
+## Features
+
+- User login
+- Two screens
+- Welcome message
+- Custom list display
+- Local data storage
+
+## Tools
+
+- MIT App Inventor
 - TinyDB
-- Custom List
+
+## Goal
+
+The goal of this project is learning the basics of mobile application development, user interface design, screen navigation and data management.
